@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-morph-segmenter"
+version = "0.1.0"
+description = "Lightweight Arabic morphological prefix-stem-suffix segmenter using BiLSTM-CRF."
+readme = "README.md"
+requires-python = ">=3.9"
+authors = [
+  { name = "Faisal Alshargi" }
+]
+dependencies = [
+  "torch",
+  "pytorch-crf"
+]
+
+[tool.setuptools.packages.find]
+where = ["."]
+
+[tool.setuptools.package-data]
+arabic_morph_segmenter = ["assets/*.pt"]
